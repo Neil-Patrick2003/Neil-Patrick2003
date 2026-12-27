@@ -1,98 +1,133 @@
-## Hey there 👋, I'm [Pavan!](https://github.com/iampavangandhi/)
+# 👋 Hey there! I'm Neil Patrick Mulingbayan
 
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-00acee?style=flat-square&logo=Twitter&logoColor=white)](https://twitter.com/iampavangandhi)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://linkedin.com/in/iampavangandhi)
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-e4405f?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/iampavangandhi/)
+### Full Stack Developer | Business Analytics | Software & Automation
 
-### Glad to see you here! 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=iampavangandhi&label=Profile%20views&color=0e75b6&style=flat" alt="iampavangandhi" /> </p>
-I am a Full Stack Developer currently leading the Tech at MyWays.ai with a mission to revolutionize how the world hires with AI. 🚀
+I'm a Full Stack Developer and BSIT graduate majoring in Business Analytics, passionate about building web applications, data-driven systems, and workflow automation solutions.
 
-I have a passion for problem-solving and pioneering first-principle thinking, driven by purpose and fueled by the challenge of finding solutions, with a strong foundation in Javascript, Nodejs, MongoDB, React, Nextjs, AWS, etc. I've led diverse tech teams covering Frontend, Backend, Machine Learning and DevOps and building scalable products from scratch with the commitment to making a positive impact through technology.
+I enjoy turning complex business problems into practical software solutions. My experience includes developing web applications, building analytics dashboards, integrating AI-assisted features, and automating repetitive business processes.
 
-I'm an explorer of new tech, an avid learner, and a problem-solver at heart. When I'm not in code, you'll find me watching tech-related YouTube videos, fueling my curiosity.
+- 💻 Currently working with Laravel, React, PHP, and JavaScript.
+- 📊 Interested in Data Analytics and Business Intelligence.
+- ⚙️ Exploring workflow automation using n8n.
+- 🤖 Interested in AI integration and intelligent applications.
+- 🚀 Passionate about building scalable and useful software solutions.
 
-Feel free to connect with me @iampavangandhi for all things tech or just to say hello! Let's shape the future of tech together. 🌟
+---
 
-Joined Github **8** years ago.
+## 🛠️ Languages and Tools
 
-Since then I pushed **3580**+ commits, opened **229**+ issues, submitted **613**+ pull requests, created **20**+ gists and contributed to **3**+ public repositories.
+### Programming Languages
 
-<hr>
-<h3 align="left">✨ Random Dev Quote::</h3>
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote" />
-</p>
-<hr>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,js,python,java](https://skillicons.dev/icons?i=php,js,python,java)" />
+\</p>
 
-Like My Work?
+### Frameworks and Libraries
 
-<a href="https://www.buymeacoffee.com/iampavangandhi" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="60px" width="217px" ></a>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=laravel,react,tailwind,html,css](https://skillicons.dev/icons?i=laravel,react,tailwind,html,css)" />
+\</p>
 
-<img align="right" height="250" width="375" alt="" src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/coder.gif" />
+### Database and Tools
 
-### Talking about Personal Stuff:
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode,docker,postman](https://skillicons.dev/icons?i=mysql,git,github,vscode,docker,postman)" /> \</p>
 
-- 🛠 &nbsp; I’m currently working with JS, TS, AWS, etc.
-- 🚀 &nbsp; I’m currently exploring ML, Gen AI, LLMs, etc.
-- 💬 &nbsp; Ask me anything [here](https://github.com/iampavangandhi/iampavangandhi/issues/2)! I am happy to help.
-- 👾 &nbsp; Fun fact: Equal is Not Always Equal in JS.
-- 📫 &nbsp; Reach me out: pavangandhi100@gmail.com.
+### Automation
 
-### My Absolute Favorites:
+\<p>   \<img src="[https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge\&logo=n8n\&logoColor=white)" /> \</p>
 
-- 💻 &nbsp; I love exploring new technologies and building cool stuff.
-- 📰 &nbsp; Reading, writing & watching Tech Stuff whenever possible.
-- 🍕 &nbsp; Meetups & Tech Events & Hackathons.
+---
 
-### Languages and Tools:
+## 🚀 Featured Projects
 
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="javascript"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" alt="typescript"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="python"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" alt="nodejs"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/aws/aws.png" alt="aws"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" alt="react"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" alt="sql"></code>
-<code><img height="27" src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSTTzPAw-55ssm1Im594xYZ9eRQu2JylrkYLg&usqp=CAU" alt="mongodb"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" alt="terminal"></code>
+### 🏡 RealSync — Property Finder with Analytics
 
-### Projects and Dev Stuffs:
+A property-finding platform developed using Laravel and React.
 
-<details>
-  <summary><b>⚡ Github Stats</b></summary>
+- Property listings and agent management.
+- Real-time messaging.
+- AI-assisted property search.
+- Authentication and role-based access control.
 
-  <br />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=iampavangandhi&show_icons=true&hide_border=true&&count_private=true&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iampavangandhi&exclude_repo=KNN-Image-Classification&show_icons=true&hide_border=true&layout=compact&langs_count=8"/>
-</details>
+### 💼 Job Finder with e-Resume Builder
 
-<details>
-  <summary><b>☄️ Github Streaks</b></summary>
+A Laravel-based job platform connecting job seekers and employers.
 
-  <br />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=iampavangandhi&hide_border=true" />
-</details>
+- Job application management.
+- Online e-resume creation.
+- Employer job posting.
+- Applicant management.
 
-<details>
-  <br />
-  <summary><b>⚙️ Things I use to get stuff done</b></summary>
-  	<ul>
-  	    <li><b>OS:</b> MacOS 13 Ventura</li>
-	    <li><b>Laptop: </b> Macbook Air M1</li>
-  	    <li><b>Browser: </b> Chrome & Safari</li>
-	    <li><b>Terminal: </b> ZSH: Oh My Zsh (PowerLevel10k)</li>
-	    <li><b>Code Editor:</b> VSCode - The best editor out there</li>
- 	    <li><b>Other Tools:</b> Postman, Notion, Bitwarden and Raindrop</li>
-	    <li><b>To Stay Updated:</b> Twitter, Product Hunt and Hacker News</li>
-	</ul>
-</details>
+### 🥗 NutriSafary
 
-#
+A healthcare and nutrition management system designed for rural healthcare centers.
 
-<div align="center">
+- Beneficiary tracking.
+- Nutrition program management.
+- Sponsorship monitoring.
+- React and Laravel integration.
 
-### Show some ❤️ by starring some of the repositories!
+### 📊 Artemis — Ecommerce Analytics Platform
 
-</div>
+An ecommerce analytics and operational intelligence platform.
+
+- Ecommerce data analytics.
+- Business reporting and dashboards.
+- Parcel journey visibility.
+- Return-to-sender monitoring.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
+\</p>
+
+## 🔥 GitHub Contribution Streak
+
+\<p align="center">
+&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 🎓 Education
+
+**Bachelor of Science in Information Technology**
+
+Major in Business Analytics
+
+Batangas State University | 2022 – 2026
+
+---
+
+## 🏆 Certifications
+
+- Information Technology Specialist – Data Analytics
+- Philippine National IT Standards (PHILNITS) – IT Passport Examination
+
+---
+
+## 💡 Personal Philosophy
+
+> Great software isn't just about writing code. It's about solving problems, creating value, and continuously improving.
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always open to learning, collaborating, and connecting with people who share an interest in software development, technology, and innovation.
+
+\<p align="left">
+&#x20; \<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">   \<i>Thanks for visiting my profile! ⭐ Feel free to explore my repositories.\</i> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=54218A&style=flat](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=54218A\&style=flat)" /> \</p>
