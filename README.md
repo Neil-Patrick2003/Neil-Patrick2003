@@ -4,13 +4,13 @@
 
 I'm a Full Stack Developer and BSIT graduate majoring in Business Analytics, passionate about building web applications, data-driven systems, and workflow automation solutions.
 
-I enjoy turning complex business problems into practical software solutions. My experience includes developing web applications, building analytics dashboards, integrating AI-assisted features, and automating repetitive business processes.
+I enjoy turning complex business problems into practical software solutions.
 
-- 💻 Currently working with Laravel, React, PHP, and JavaScript.
-- 📊 Interested in Data Analytics and Business Intelligence.
-- ⚙️ Exploring workflow automation using n8n.
-- 🤖 Interested in AI integration and intelligent applications.
-- 🚀 Passionate about building scalable and useful software solutions.
+- 💻 Laravel, React, PHP, and JavaScript
+- 📊 Data Analytics and Business Intelligence
+- ⚙️ Workflow Automation using n8n
+- 🤖 AI Integration and Intelligent Applications
+- 🚀 Scalable Software and Web Applications
 
 ---
 
@@ -18,23 +18,29 @@ I enjoy turning complex business problems into practical software solutions. My 
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,js,python,java](https://skillicons.dev/icons?i=php,js,python,java)" />
-\</p>
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### Frameworks and Libraries
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=laravel,react,tailwind,html,css](https://skillicons.dev/icons?i=laravel,react,tailwind,html,css)" />
-\</p>
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Database and Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode,docker,postman](https://skillicons.dev/icons?i=mysql,git,github,vscode,docker,postman)" /> \</p>
-
-### Automation
-
-\<p>   \<img src="[https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge\&logo=n8n\&logoColor=white)" /> \</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 ---
 
@@ -80,16 +86,13 @@ An ecommerce analytics and operational intelligence platform.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
-## 🔥 GitHub Contribution Streak
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" />
-\</p>
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -120,14 +123,10 @@ Batangas State University | 2022 – 2026
 
 I'm always open to learning, collaborating, and connecting with people who share an interest in software development, technology, and innovation.
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
 
 ---
 
-\<p align="center">   \<i>Thanks for visiting my profile! ⭐ Feel free to explore my repositories.\</i> \</p>
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=54218A&style=flat)
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=54218A&style=flat](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=54218A\&style=flat)" /> \</p>
+⭐ Thanks for visiting my profile!
