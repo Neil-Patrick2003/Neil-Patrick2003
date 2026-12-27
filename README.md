@@ -52,7 +52,7 @@ My focus is not just writing code, but understanding problems, engineering solut
 
 ## 🚀 Featured Projects
 
-### 🌿 WellSync — Employee Wellness Platform
+### 🌿 Welle — Employee Wellness Platform
 
 A wellness tracking platform designed to help employees build healthy daily habits and help managers monitor employee participation.
 
