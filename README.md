@@ -83,14 +83,6 @@ A property-finding platform developed using Laravel and React.
 - AI-assisted property search.
 - Authentication and role-based access control.
 
----
-
-## 🟩 GitHub Contribution Activity
-
-![Neil Patrick's GitHub Contributions](https://ghchart.rshah.org/40C463/Neil-Patrick2003)
-
----
-
 ## 🎓 Education
 
 **Bachelor of Science in Information Technology**
