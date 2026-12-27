@@ -1,16 +1,18 @@
 # 👋 Hey there! I'm Neil Patrick Mulingbayan
 
-### 💻 Full Stack Developer | Business Analytics | Software & Automation
+### 💻 Full Stack Developer | AI-Assisted Development | Business Analytics
 
-I'm a Full Stack Developer and BSIT graduate majoring in Business Analytics, passionate about building web applications, data-driven systems, and workflow automation solutions.
+I'm a Full Stack Developer who builds practical, scalable, and business-driven software solutions. I work across the development lifecycle—from understanding requirements and designing system architecture to implementation, debugging, and deployment.
 
-I enjoy turning complex business problems into practical software solutions. My experience includes developing web applications, building analytics dashboards, integrating AI-assisted features, and automating repetitive business processes.
+I leverage AI as a development tool to accelerate workflows, explore solutions, and improve productivity, while maintaining ownership of the code, technical decisions, and overall system quality.
 
-- 💻 Working with Laravel, React, Next.js, PHP, and JavaScript.
-- 📊 Interested in Data Analytics and Business Intelligence.
-- ⚙️ Exploring workflow automation using n8n.
-- 🤖 Interested in AI integration and intelligent applications.
-- 🚀 Passionate about building scalable and useful software solutions.
+My focus is not just writing code, but understanding problems, engineering solutions, and building software that delivers real-world value.
+
+- 💻 Building full stack applications using Laravel, React, and Next.js.
+- 🤖 Using AI to enhance development workflows and problem-solving.
+- 📊 Applying Business Analytics to create data-driven solutions.
+- ⚙️ Exploring workflow automation and system integrations.
+- 🚀 Focused on clean code, system architecture, and continuous improvement.
 
 ---
 
@@ -83,23 +85,9 @@ A property-finding platform developed using Laravel and React.
 
 ---
 
-## 📊 GitHub Statistics
+## 🟩 GitHub Contribution Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Neil-Patrick2003&show_icons=true&hide_border=true&title_color=40C463&icon_color=40C463&text_color=9CA3AF&bg_color=0D1117&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Neil-Patrick2003&layout=compact&hide_border=true&title_color=40C463&text_color=9CA3AF&bg_color=0D1117&langs_count=8)
-
----
-
-## 🔥 GitHub Contribution Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Neil-Patrick2003&hide_border=true&background=0D1117&ring=40C463&fire=40C463&currStreakLabel=40C463&sideLabels=40C463&currStreakNum=40C463&sideNums=40C463&dates=9CA3AF)
-
----
-
-## 🟩 Contribution Activity
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Neil-Patrick2003&bg_color=0D1117&color=40C463&line=40C463&point=FFFFFF&area=true&hide_border=true)
+![Neil Patrick's GitHub Contributions](https://ghchart.rshah.org/40C463/Neil-Patrick2003)
 
 ---
 
@@ -120,17 +108,17 @@ Batangas State University | 2022 – 2026
 
 ---
 
-## 💡 My Philosophy
+## 💡 Development Philosophy
 
-> Great software isn't just about writing code. It's about solving problems, creating value, and continuously improving.
+> AI can accelerate development, but engineering judgment, problem-solving, and understanding the system make the difference.
 
-I believe technology should make things better, simplify processes, and create meaningful impact.
+I believe great software comes from understanding the problem first, making thoughtful technical decisions, and continuously improving the solution.
 
 ---
 
 ## 🤝 Let's Connect!
 
-I'm always open to learning, collaborating, and connecting with people who share an interest in software development, technology, and innovation.
+I'm always open to learning, collaborating, and connecting with people who share an interest in software development, AI, analytics, and technology.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=40C463)](https://github.com/Neil-Patrick2003)
 
